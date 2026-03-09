@@ -1,0 +1,15 @@
+<div class="container">
+    <h2>Ваша корзина</h2>
+    <table>
+        {% for item in cart_items %}
+        <tr>
+            <td>{{ item.product.name }}</td>
+            <td>{{ item.quantity }} шт.</td>
+            <td>{{ item.total_price }} ₽</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <hr>
+    <h3>Итого: {{ total_price }} ₽</h3>
+    <button class="btn">Оформить заказ</button>
+</div>
